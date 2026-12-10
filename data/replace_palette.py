@@ -6,7 +6,7 @@ sys.path.append(str(Path.cwd()))
 
 
 ### Debug ###
-CACHE = True
+CACHE = False
 
 
 if not Path(Path(__file__).resolve().parent).name == "data":
@@ -24,7 +24,7 @@ MCVERSION = blpack.import_config_version()
 TEMPDIR = "blockerlocker_temp"
 
 blpack.remove_paths([
-    "data/place_block_shift_palette/function/zzz/replace"
+    "data/replace_palette"
 ])
 
 blpack.datagen_reports(MCVERSION,TEMPDIR)
@@ -40,9 +40,9 @@ def replace_function(block_id,function_name):
             properties += f"{property}={state["properties"][property]},"
         properties = properties[:-1]
         properties += "]"
-        function.append(f"$fill $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) $(fill){properties} replace $(replace){properties} strict")
+        function.append(f"$fill $(region) $(fill){properties} replace $(replace){properties} strict")
 
-    blpack.string_to_file("\n".join(function),"data/place_block_shift_palette/function/zzz/replace",f"{function_name}.mcfunction")
+    blpack.string_to_file("\n".join(function),"data/replace_palette/function",f"{function_name}.mcfunction")
 
 replace_function("minecraft:acacia_stairs","stair")
 replace_function("minecraft:acacia_slab","slab")
@@ -53,9 +53,16 @@ replace_function("minecraft:acacia_trapdoor","trapdoor")
 replace_function("minecraft:acacia_button","button")
 replace_function("minecraft:acacia_pressure_plate","pressure_plate")
 replace_function("minecraft:acacia_sign","sign")
+replace_function("minecraft:acacia_wall_sign","wall_sign")
 replace_function("minecraft:acacia_hanging_sign","hanging_sign")
+replace_function("minecraft:acacia_wall_hanging_sign","wall_hanging_sign")
 replace_function("minecraft:acacia_log","pillar")
 replace_function("minecraft:andesite_wall","wall")
+replace_function("minecraft:lever","lever")
+replace_function("minecraft:white_bed","bed")
+replace_function("minecraft:white_candle","candle")
+replace_function("minecraft:white_banner","banner")
+replace_function("minecraft:white_wall_banner","wall_banner")
 
 
 if CACHE != True: blpack.remove_paths(TEMPDIR)
