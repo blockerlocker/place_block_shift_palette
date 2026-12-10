@@ -1,0 +1,7 @@
+{
+    "values": [
+        "#blpack:load",
+        "block_actions:load",
+        "iris:setup/load"
+    ]
+}

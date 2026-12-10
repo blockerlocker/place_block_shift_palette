@@ -1,0 +1,1 @@
+$execute positioned $(x) $(y) $(z) run function #block_actions:mined_block

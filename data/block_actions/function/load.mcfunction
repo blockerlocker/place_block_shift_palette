@@ -1,0 +1,3 @@
+scoreboard objectives add block_actions_x dummy
+scoreboard objectives add block_actions_y dummy
+scoreboard objectives add block_actions_z dummy

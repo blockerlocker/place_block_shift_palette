@@ -1,0 +1,10 @@
+{
+    "criteria": {
+        "placed_block": {
+            "trigger": "placed_block"
+        }
+    },
+    "rewards": {
+        "function": "block_actions:placed_block/main"
+    }
+}

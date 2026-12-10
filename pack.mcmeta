@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "When the player places a block, the palette of their build is randomized.",
+    "min_format": 129,
+    "max_format": 129
+  }
+}

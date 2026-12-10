@@ -1,0 +1,2 @@
+$fill $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) $(fill)[powered=true] replace $(replace)[powered=true] strict
+$fill $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) $(fill)[powered=false] replace $(replace)[powered=false] strict
