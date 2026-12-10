@@ -1,6 +1,3 @@
 {
-    "version": "latest-release",
-    "data/data_registries": {
-        "blocks": ["tag"]
-    }
+    "version": "latest-release"
 }
