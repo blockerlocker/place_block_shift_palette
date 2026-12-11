@@ -1,0 +1,1 @@
+$setblock ~ ~ ~ $(block_id)$(trapdoors) strict

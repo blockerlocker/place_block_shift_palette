@@ -1,0 +1,1 @@
+$setblock ~ ~ ~ $(block_id)$(standing_signs) strict

@@ -1,0 +1,1 @@
+$data modify storage place_block_shift_palette:temp all.properties set value "[$(0state)$(0sep)$(1state)$(1sep)$(2state)$(2sep)$(3state)$(3sep)$(4state)$(4sep)$(5state)$(5sep)$(6state)]"

@@ -1,0 +1,1 @@
+$setblock ~ ~ ~ $(block_id)$(ceiling_hanging_signs) strict
